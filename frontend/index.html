@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b5137">
+    <title>JolBondhu | Flood-aware Bangladesh</title>
+    <link rel="preconnect" href="https://unpkg.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="#/home" aria-label="JolBondhu home">
+            <span class="brand-mark" aria-hidden="true">জল</span>
+            <span><strong>JolBondhu</strong><small>Safer journeys, together</small></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+            <a href="#/home" data-nav="home">Home</a>
+            <a href="#/reports" data-nav="reports">Report dashboard</a>
+            <a href="#/report" data-nav="report">Submit a report</a>
+            <a href="#/routes" data-nav="routes">Safe routes</a>
+            <a href="#/community" data-nav="community">Community updates</a>
+            <a href="#/admin" data-nav="admin" class="admin-nav" hidden>Admin</a>
+        </nav>
+        <div class="header-actions">
+            <span id="userStatus" class="user-status">Guest</span>
+            <a id="loginBtn" class="button button-outline button-small" href="#/login">Log in</a>
+            <button id="logoutBtn" class="button button-small" type="button" hidden>Log out</button>
+        </div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer class="site-footer">
+        <span>Made for Bangladesh, with care.</span>
+        <span>JolBondhu · Community flood awareness</span>
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
